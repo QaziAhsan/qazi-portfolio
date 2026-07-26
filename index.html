@@ -1,0 +1,1832 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qazi — Shopify &amp; Frontend Developer</title>
+    <meta
+      name="description"
+      content="Shopify theme developer and frontend engineer. Custom stores, Liquid, HTML/CSS/JS, jQuery and CMS work for brands worldwide."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (!t)
+            t = matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a href="#top" class="logo">qazi<span class="accent">.dev</span></a>
+        <div class="nav-right">
+          <nav class="links" id="navLinks">
+            <a href="#about"><span class="num">01.</span>about</a>
+            <a href="#skills"><span class="num">02.</span>skills</a>
+            <a href="#services"><span class="num">03.</span>services</a>
+            <a href="#work"><span class="num">04.</span>work</a>
+            <a href="#contact"><span class="num">05.</span>contact</a>
+            <a href="#contact" class="btn">Hire me</a>
+          </nav>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle light and dark theme"
+            title="Toggle theme"
+          >
+            <span class="t-sun">&#9728;</span
+            ><span class="t-moon">&#9789;</span>
+          </button>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            &#8801;
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="intro reveal">Hi, my name is</p>
+        <h1 class="reveal">
+          Qazi Ahsan.<span class="sub"
+            >I build fast, beautiful storefronts.</span
+          >
+        </h1>
+        <p class="lead reveal">
+          I'm a
+          <strong style="color: var(--text)">Shopify theme developer</strong>
+          &amp; frontend engineer. I've built and customized
+          <strong style="color: var(--text)">100+ live stores</strong> — turning
+          designs into pixel-perfect, high-converting, maintainable code with
+          Liquid, HTML, CSS, JavaScript &amp; jQuery.
+        </p>
+        <div class="cta-row reveal">
+          <a href="#work" class="btn solid">View my work &#8594;</a>
+          <a href="#contact" class="btn">Get in touch</a>
+        </div>
+        <div class="stat-row reveal">
+          <div class="stat">
+            <div class="n">100+</div>
+            <div class="l">Live stores</div>
+          </div>
+          <div class="stat">
+            <div class="n">Shopify</div>
+            <div class="l">Theme dev</div>
+          </div>
+          <div class="stat">
+            <div class="n">Frontend</div>
+            <div class="l">HTML / CSS / JS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2><span class="idx">01.</span>About me</h2>
+          <div class="line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>
+              Hello! I'm Qazi, a developer focused on ecommerce and the web.
+              Over the past several years I've crafted and customized
+              <strong>custom Shopify themes</strong> and frontend experiences
+              for brands across fashion, beauty, food, footwear, luxury resale
+              and more.
+            </p>
+            <p>
+              My work sits where clean design meets solid engineering:
+              translating Figma/PSD designs into responsive, accessible,
+              performance-minded storefronts. I'm comfortable from the Liquid
+              template layer down to the CSS, wiring up interactivity with
+              vanilla JS and jQuery, and integrating apps and CMS platforms.
+            </p>
+            <p>
+              I care about the details — fast load times, smooth interactions,
+              and code the next developer can actually read. Right now I'm
+              looking to bring that to a product-focused team.
+            </p>
+          </div>
+          <div class="about-right reveal">
+            <div class="portrait">
+              <img
+                src="assets/ahsan.jpg"
+                alt="Ahsan — Shopify &amp; Frontend Developer"
+              />
+              <span class="ptag">Qazi &#183; Shopify + FE Dev</span>
+            </div>
+            <div class="about-card">
+              <div class="row">
+                <span class="k">role</span
+                ><span class="v accent">Shopify + FE Dev</span>
+              </div>
+              <div class="row">
+                <span class="k">stores built</span><span class="v">100+</span>
+              </div>
+              <div class="row">
+                <span class="k">focus</span><span class="v">Ecommerce UI</span>
+              </div>
+              <div class="row">
+                <span class="k">location</span><span class="v">Remote</span>
+              </div>
+              <div class="row">
+                <span class="k">status</span
+                ><span class="v accent">Open to work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2><span class="idx">02.</span>Skills &amp; tech</h2>
+          <div class="line"></div>
+        </div>
+        <div class="skills-groups">
+          <div class="skill-cat reveal">
+            <h3>Shopify</h3>
+            <div class="chips">
+              <span class="chip">Liquid</span><span class="chip">Theme dev</span
+              ><span class="chip">Sections</span
+              ><span class="chip">Metafields</span
+              ><span class="chip">Online Store 2.0</span
+              ><span class="chip">AJAX cart</span
+              ><span class="chip">App integration</span
+              ><span class="chip">Dawn</span>
+            </div>
+          </div>
+          <div class="skill-cat reveal">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span class="chip">HTML5</span><span class="chip">CSS3</span
+              ><span class="chip">JavaScript</span
+              ><span class="chip">jQuery</span
+              ><span class="chip">Responsive</span><span class="chip">SCSS</span
+              ><span class="chip">Tailwind</span
+              ><span class="chip">Accessibility</span>
+            </div>
+          </div>
+          <div class="skill-cat reveal">
+            <h3>CMS &amp; Tools</h3>
+            <div class="chips">
+              <span class="chip">WordPress</span><span class="chip">Git</span
+              ><span class="chip">Figma</span><span class="chip">Webpack</span
+              ><span class="chip">REST APIs</span
+              ><span class="chip">Performance</span><span class="chip">SEO</span
+              ><span class="chip">Cross-browser</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2><span class="idx">03.</span>Shopify services</h2>
+          <div class="line"></div>
+        </div>
+        <p class="section-sub reveal">
+          Shopify design, development, and growth services for DTC and B2B
+          brands — built for performance, scalability, and conversions.
+        </p>
+        <div class="svc-grid">
+          <article class="svc reveal">
+            <div class="no">01</div>
+            <h3>Custom Shopify Store Development</h3>
+            <p>
+              End-to-end Shopify stores built from scratch around your brand,
+              catalog, and operations — optimized for performance and
+              conversions from day one.
+            </p>
+            <div class="svc-tags">
+              <span>Store setup</span><span>Custom build</span
+              ><span>DTC &amp; B2B</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">02</div>
+            <h3>Theme Development &amp; Customization</h3>
+            <p>
+              Custom Shopify theme development and deep customizations with
+              clean, flexible Liquid code and consistent cross-device
+              experiences.
+            </p>
+            <div class="svc-tags">
+              <span>Liquid</span><span>Custom themes</span
+              ><span>Cross-device</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">03</div>
+            <h3>Online Store 2.0 Development</h3>
+            <p>
+              Modular sections, metafields, and flexible content blocks so your
+              team can build and edit pages without ever touching code.
+            </p>
+            <div class="svc-tags">
+              <span>Sections</span><span>Metafields</span
+              ><span>App blocks</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">04</div>
+            <h3>Landing Page &amp; Conversion Design</h3>
+            <p>
+              High-converting landing and campaign pages for launches, paid
+              traffic, and collections — designed to reduce friction and drive
+              add-to-carts.
+            </p>
+            <div class="svc-tags">
+              <span>Landing pages</span><span>CRO</span
+              ><span>Product pages</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">05</div>
+            <h3>Store Speed &amp; Performance</h3>
+            <p>
+              Faster load times and better Core Web Vitals through asset, code,
+              and app cleanup — without compromising design quality.
+            </p>
+            <div class="svc-tags">
+              <span>Core Web Vitals</span><span>Asset cleanup</span
+              ><span>Audits</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">06</div>
+            <h3>App &amp; API Integrations</h3>
+            <p>
+              Secure integrations with payment gateways, shipping tools, CRMs,
+              and third-party apps that support your daily operations.
+            </p>
+            <div class="svc-tags">
+              <span>Payments</span><span>Shipping</span
+              ><span>3rd-party apps</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">07</div>
+            <h3>QA &amp; Bug Fixes</h3>
+            <p>
+              Cross-browser, cross-device testing and fixes across theme, cart,
+              and checkout flows to keep every customer journey solid.
+            </p>
+            <div class="svc-tags">
+              <span>Cross-browser</span><span>Checkout QA</span
+              ><span>Fixes</span>
+            </div>
+          </article>
+
+          <article class="svc reveal">
+            <div class="no">08</div>
+            <h3>Maintenance &amp; Support</h3>
+            <p>
+              Ongoing updates, enhancements, and quick issue resolution to keep
+              your store secure, compatible, and performing as it grows.
+            </p>
+            <div class="svc-tags">
+              <span>Monthly support</span><span>Enhancements</span
+              ><span>Monitoring</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2><span class="idx">04.</span>Selected work</h2>
+          <div class="line"></div>
+        </div>
+        <p class="section-sub reveal">
+          A selection of live Shopify stores and frontend builds. Hover any card
+          and click to open the live site.
+        </p>
+        <div class="filters reveal" id="filters">
+          <button class="active" data-filter="all">
+            All<span class="c">31</span>
+          </button>
+          <button data-filter="shopify">
+            Shopify<span class="c">21</span>
+          </button>
+          <button data-filter="frontend">
+            Frontend<span class="c">10</span>
+          </button>
+        </div>
+        <div class="proj-grid">
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #d99a2b; --acc2: #7a4a12"
+          >
+            <a href="https://cambie.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>cambie.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Cambie</div>
+                    <div class="ct">Chocolate &amp; Pastry Supply</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="cambie"
+                    data-og=""
+                    src="shots/Cambie.webp"
+                    onerror="imgFallback(this)"
+                    alt="Cambie"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Cambie</h3>
+              <div class="ct-tag">Chocolate &amp; Pastry Supply</div>
+              <p>
+                B2B storefront for a chocolate, pastry &amp; baking-ingredient
+                supplier — a dual-audience mega-menu (Business vs. Home), fast
+                ingredient search, and bulk ordering.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #1f6feb; --acc2: #0b3d91"
+          >
+            <a href="https://www.blueruby.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>blueruby.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Blue Ruby</div>
+                    <div class="ct">Jewellery Boutique</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="blueruby"
+                    data-og="https://www.blueruby.com/cdn/shop/files/Social_Sharing_Image_-_Shopify.jpg"
+                    src="shots/blueruby.webp"
+                    onerror="imgFallback(this)"
+                    alt="Blue Ruby"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Blue Ruby</h3>
+              <div class="ct-tag">Jewellery Boutique</div>
+              <p>
+                Vancouver jewellery boutique — refined product pages, collection
+                filtering, and a polished, mobile-first shopping flow.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #e05d44; --acc2: #7a2418"
+          >
+            <a href="https://www.rsvlts.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>rsvlts.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">RSVLTS</div>
+                    <div class="ct">Apparel / KUNUFLEX&#8482;</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="rsvlts"
+                    data-og=""
+                    src="shots/rsvlts.webp"
+                    onerror="imgFallback(this)"
+                    alt="RSVLTS"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>RSVLTS</h3>
+              <div class="ct-tag">Apparel / KUNUFLEX&#8482;</div>
+              <p>
+                High-energy apparel brand — bold product pages, drop-style
+                merchandising, and snappy AJAX cart interactions.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>JS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #17a2a2; --acc2: #0b4a4a"
+          >
+            <a href="https://www.standshoes.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>standshoes.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">STAND+</div>
+                    <div class="ct">Performance Footwear</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="standshoes"
+                    data-og="https://www.standshoes.com/cdn/shop/files/STAND_TM_Social_Share_Icon_1200_x_628_1200x1200.jpg"
+                    src="shots/standshoes.webp"
+                    onerror="imgFallback(this)"
+                    alt="STAND+"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>STAND+</h3>
+              <div class="ct-tag">Performance Footwear</div>
+              <p>
+                Energy-recovery footwear brand — benefit-driven landing
+                sections, comparison content, and a conversion-focused product
+                page.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #8957e5; --acc2: #3d2a72"
+          >
+            <a href="https://andreamaack.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>andreamaack.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Andrea Maack</div>
+                    <div class="ct">Luxury Fragrance</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="andreamaack"
+                    data-og="https://cdn.shopify.com/s/files/1/0631/8895/9477/files/OG-image-AM.jpg"
+                    src="shots/andreamaack.avif"
+                    onerror="imgFallback(this)"
+                    alt="Andrea Maack"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Andrea Maack</h3>
+              <div class="ct-tag">Luxury Fragrance</div>
+              <p>
+                Scandinavian luxury perfume house — editorial layout, immersive
+                typography, and an elevated, minimal storefront.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #c9367a; --acc2: #6d1b45"
+          >
+            <a href="https://fameoffcentral.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>fameoffcentral.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Fame Off Central</div>
+                    <div class="ct">Women's Fashion</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="fameoffcentral"
+                    data-og=""
+                    src="shots/fameoffcentral.png"
+                    onerror="imgFallback(this)"
+                    alt="Fame Off Central"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Fame Off Central</h3>
+              <div class="ct-tag">Women's Fashion</div>
+              <p>
+                Women's modest-fashion retailer — sale-driven merchandising,
+                category-rich navigation, and promo banners throughout the
+                theme.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #2f81f7; --acc2: #123a6b"
+          >
+            <a href="https://enday.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>enday.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Enday</div>
+                    <div class="ct">Consumer Brand</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="enday"
+                    data-og=""
+                    src="shots/enday.png"
+                    onerror="imgFallback(this)"
+                    alt="Enday"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Enday</h3>
+              <div class="ct-tag">Consumer Brand</div>
+              <p>
+                Product-forward storefront — clean theme with streamlined
+                navigation and a frictionless checkout flow.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>HTML</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #2ea043; --acc2: #10451f"
+          >
+            <a href="https://fattypack.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>fattypack.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">FattyPack</div>
+                    <div class="ct">Wearable Storage</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="fattypack"
+                    data-og=""
+                    src="shots/fattypack.png"
+                    onerror="imgFallback(this)"
+                    alt="FattyPack"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>FattyPack</h3>
+              <div class="ct-tag">Wearable Storage</div>
+              <p>
+                Single-product-led brand — a story-driven landing page, sticky
+                add-to-cart, and bundle upsells.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>JS</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #b0873b; --acc2: #4a3410"
+          >
+            <a
+              href="https://www.husbandpillow.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>husbandpillow.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Husband Pillow</div>
+                    <div class="ct">Home / Comfort</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="husbandpillow"
+                    data-og=""
+                    src="shots/husbandPillow.webp"
+                    onerror="imgFallback(this)"
+                    alt="Husband Pillow"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Husband Pillow</h3>
+              <div class="ct-tag">Home / Comfort</div>
+              <p>
+                Original Husband Pillow&#174; brand — trust-badge-rich product
+                pages, variant selectors, and a trial-driven conversion layout.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #c9367a; --acc2: #6d1b45"
+          >
+            <a href="https://rootpretty.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>rootpretty.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Root Pretty</div>
+                    <div class="ct">Clean Beauty</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="rootpretty"
+                    data-og=""
+                    src="shots/Root.webp"
+                    onerror="imgFallback(this)"
+                    alt="Root Pretty"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Root Pretty</h3>
+              <div class="ct-tag">Clean Beauty</div>
+              <p>
+                Natural &amp; organic makeup brand — shade-driven product pages,
+                ingredient callouts, and a soft, on-brand UI.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #8957e5; --acc2: #3d2a72"
+          >
+            <a href="https://turnabout.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>turnabout.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Turnabout</div>
+                    <div class="ct">Luxury Resale</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="turnabout"
+                    data-og=""
+                    src="shots/turnabout.png"
+                    onerror="imgFallback(this)"
+                    alt="Turnabout"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Turnabout</h3>
+              <div class="ct-tag">Luxury Resale</div>
+              <p>
+                Canada's leading luxury consignment resale — authenticated
+                listings, designer filtering, and buy/sell flows.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #b0873b; --acc2: #4a3410"
+          >
+            <a href="https://abronzeage.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>abronzeage.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">A Bronze Age</div>
+                    <div class="ct">Made-in-Canada Fashion</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="abronzeage"
+                    data-og=""
+                    src="shots/abronzeage.png"
+                    onerror="imgFallback(this)"
+                    alt="A Bronze Age"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>A Bronze Age</h3>
+              <div class="ct-tag">Made-in-Canada Fashion</div>
+              <p>
+                Contemporary clothing &amp; accessories label — lookbook-style
+                collections, lifestyle imagery, and a refined minimal theme.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #e05d44; --acc2: #7a2418"
+          >
+            <a
+              href="https://www.wdrobeapparel.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>wdrobeapparel.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Wardrobe Apparel</div>
+                    <div class="ct">Designer Fashion</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="wdrobe"
+                    data-og=""
+                    src="shots/wdrobe.png"
+                    onerror="imgFallback(this)"
+                    alt="Wardrobe Apparel"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Wardrobe Apparel</h3>
+              <div class="ct-tag">Designer Fashion</div>
+              <p>
+                Premium women's fashion marketplace — a multi-brand catalog,
+                rich filtering, and a bold editorial homepage.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>JS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #2ea043; --acc2: #10451f"
+          >
+            <a href="https://turfactive.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>turfactive.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">TurF Active</div>
+                    <div class="ct">Activewear / Lifestyle</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="turfactive"
+                    data-og="https://turfactive.com/cdn/shop/files/Untitled_design_4.jpg"
+                    src="shots/turfactive.png"
+                    onerror="imgFallback(this)"
+                    alt="TurF Active"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>TurF Active</h3>
+              <div class="ct-tag">Activewear / Lifestyle</div>
+              <p>
+                Activewear &amp; lifestyle brand — dynamic hero sections,
+                collection storytelling, and everyday-essentials merchandising.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #d99a2b; --acc2: #7a4a12"
+          >
+            <a href="https://www.shoptinkr.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>shoptinkr.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">TINKR</div>
+                    <div class="ct">Modern Hand Tools</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="tinkr"
+                    data-og="https://www.shoptinkr.com/cdn/shop/files/Untitled_design_18.png"
+                    src="shots/tinkr.png"
+                    onerror="imgFallback(this)"
+                    alt="TINKR"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>TINKR</h3>
+              <div class="ct-tag">Modern Hand Tools</div>
+              <p>
+                Design-led hand-tool brand — aesthetic product pages, feature
+                callouts, and a clean, DIY-friendly storefront.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="shopify"
+            style="--acc1: #17a2a2; --acc2: #0b4a4a"
+          >
+            <a
+              href="https://solsticesunglasses.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>solsticesunglasses.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Solstice</div>
+                    <div class="ct">Designer Eyewear</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="solstice"
+                    data-og=""
+                    src="shots/solstice.png"
+                    onerror="imgFallback(this)"
+                    alt="Solstice Sunglasses"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Solstice Sunglasses</h3>
+              <div class="ct-tag">Designer Eyewear</div>
+              <p>
+                Designer sunglasses retailer (Dior, Ray-Ban, Gucci) —
+                brand-driven navigation, product filtering, and a sleek catalog.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="shopify" style="--acc1: #2ea043; --acc2: #10451f">
+            <a href="https://skeisan.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>skeisan.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">SKEISAN</div>
+                    <div class="ct">Tea Brand</div>
+                  </div>
+                  <img class="shot-img" data-slug="skeisan" data-og="https://skeisan.com/cdn/shop/files/SKEISAN_MIKEMEYER_4N8A0752.png" src="shots/skeisan.png" onerror="imgFallback(this)" alt="SKEISAN" />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>SKEISAN</h3>
+              <div class="ct-tag">Tea Brand &middot; Germany</div>
+              <p>
+                Modern German tea brand — a clean, design-led storefront with
+                editorial product pages and a refined, minimal aesthetic.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="shopify" style="--acc1: #e05d44; --acc2: #7a2418">
+            <a href="https://retro-rifle.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>retro-rifle.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Retro Rifle</div>
+                    <div class="ct">Apparel &middot; Limited Drops</div>
+                  </div>
+                  <img class="shot-img" data-slug="retrorifle" data-og="https://retro-rifle.com/cdn/shop/files/Social-Share-GIF.gif" src="shots/retrorifle.png" onerror="imgFallback(this)" alt="Retro Rifle" />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Retro Rifle</h3>
+              <div class="ct-tag">Apparel &middot; Limited Drops</div>
+              <p>
+                Limited-drop apparel brand (button-downs &amp; flannels) —
+                drop-style merchandising, review-rich product pages, and
+                urgency-driven layouts.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>JS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="shopify" style="--acc1: #17a2a2; --acc2: #0b4a4a">
+            <a href="https://sidekicktool.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>sidekicktool.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Sidekick</div>
+                    <div class="ct">Recovery Tools</div>
+                  </div>
+                  <img class="shot-img" data-slug="sidekick" data-og="" src="shots/sidekick.webp" onerror="imgFallback(this)" alt="Sidekick" />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Sidekick</h3>
+              <div class="ct-tag">Injury-Recovery Tools</div>
+              <p>
+                Muscle-therapy &amp; injury-recovery tools — education-driven
+                product pages, technique content, and a conversion-focused
+                storefront.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="shopify" style="--acc1: #8957e5; --acc2: #3d2a72">
+            <a href="https://fweygo.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>fweygo.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">Fweygo</div>
+                    <div class="ct">Consumer Brand</div>
+                  </div>
+                  <img class="shot-img" data-slug="fweygo" data-og="" src="shots/fweygo.webp" onerror="imgFallback(this)" alt="Fweygo" />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Fweygo</h3>
+              <div class="ct-tag">Direct-to-Consumer Brand</div>
+              <p>
+                Direct-to-consumer brand storefront — a clean Shopify theme build
+                with a product-forward layout and streamlined checkout.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>HTML</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="shopify" style="--acc1: #2f81f7; --acc2: #123a6b">
+            <a href="https://chewrevgum.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"><span class="lock"></span>chewrevgum.com</span>
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Shopify Store</div>
+                    <div class="nm">REV Gum</div>
+                    <div class="ct">Energy &amp; Electrolyte Gum</div>
+                  </div>
+                  <img class="shot-img" data-slug="chewrevgum" data-og="https://chewrevgum.com/cdn/shop/files/STK1910P_Logos_REV_ENERGY_GUM_spearmint.jpg" src="shots/revgum.webp" onerror="imgFallback(this)" alt="REV Gum" />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>REV Gum</h3>
+              <div class="ct-tag">Energy &amp; Electrolyte Gum</div>
+              <p>
+                Sugar-free energy &amp; electrolyte gum brand — benefit-driven
+                product pages, subscription options, and a bold, fast-loading
+                storefront.
+              </p>
+              <div class="tags">
+                <span>Shopify</span><span>Liquid</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #2ea043; --acc2: #10451f"
+          >
+            <a
+              href="https://www.cherryhillclub.ca/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>cherryhillclub.ca</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Cherry Hill Club</div>
+                    <div class="ct">Private Golf Club</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="cherryhill"
+                    data-og=""
+                    src="shots/cherryhill.png"
+                    onerror="imgFallback(this)"
+                    alt="Cherry Hill Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Cherry Hill Club</h3>
+              <div class="ct-tag">Private Golf Club &middot; Ridgeway, ON</div>
+              <p>
+                Private golf &amp; country club site — responsive build with
+                event listings, member pages, and an image-led, elegant layout.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #1f6feb; --acc2: #0b3d91"
+          >
+            <a href="https://cynwydclub.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>cynwydclub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Cynwyd Club</div>
+                    <div class="ct">Athletic &amp; Social Club</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="cynwyd"
+                    data-og=""
+                    src="shots/cynwyd.png"
+                    onerror="imgFallback(this)"
+                    alt="Cynwyd Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Cynwyd Club</h3>
+              <div class="ct-tag">Athletic &amp; Social Club</div>
+              <p>
+                Historic athletic &amp; social club — clean multi-page frontend
+                covering membership, programs and events.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #17a2a2; --acc2: #0b4a4a"
+          >
+            <a
+              href="https://www.sausalitoyachtclub.org/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>sausalitoyachtclub.org</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Sausalito Yacht Club</div>
+                    <div class="ct">Yacht Club &middot; CA</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="sausalito"
+                    data-og=""
+                    src="shots/syc.png"
+                    onerror="imgFallback(this)"
+                    alt="Sausalito Yacht Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Sausalito Yacht Club</h3>
+              <div class="ct-tag">Yacht Club &middot; Sausalito, CA</div>
+              <p>
+                California yacht club — member-facing site with events calendar,
+                galleries and club information, built fully responsive.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #2ea043; --acc2: #10451f"
+          >
+            <a href="https://eaglepointe.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>eaglepointe.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Eagle Pointe</div>
+                    <div class="ct">Golf Course &middot; IN</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="eaglepointe"
+                    data-og=""
+                    src="shots/eaglepoint.png"
+                    onerror="imgFallback(this)"
+                    alt="Eagle Pointe Golf Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Eagle Pointe Golf Club</h3>
+              <div class="ct-tag">Golf Course &middot; Southern Indiana</div>
+              <p>
+                18-hole championship golf club — tee-time-driven landing pages,
+                course information and a booking-focused layout.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #2f81f7; --acc2: #123a6b"
+          >
+            <a
+              href="https://www.hyannisportclub.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>hyannisportclub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Hyannisport Club</div>
+                    <div class="ct">Golf Club &middot; MA</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="hyannisport"
+                    data-og=""
+                    src="shots/hyannisport.png"
+                    onerror="imgFallback(this)"
+                    alt="Hyannisport Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Hyannisport Club</h3>
+              <div class="ct-tag">Golf Club &middot; Hyannis Port, MA</div>
+              <p>
+                Historic Cape Cod golf club — refined frontend with member
+                pages, event sections and a photo-rich homepage.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #8957e5; --acc2: #3d2a72"
+          >
+            <a
+              href="https://www.capitolhillclub.org/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>capitolhillclub.org</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Capitol Hill Club</div>
+                    <div class="ct">Members Club &middot; DC</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="capitolhill"
+                    data-og=""
+                    src="shots/capitolhill.png"
+                    onerror="imgFallback(this)"
+                    alt="Capitol Hill Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Capitol Hill Club</h3>
+              <div class="ct-tag">
+                Private Members Club &middot; Washington, DC
+              </div>
+              <p>
+                Washington, DC private members club — professional multi-page
+                site with events, dining and membership content.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #b0873b; --acc2: #4a3410"
+          >
+            <a
+              href="https://www.lansdowneclub.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>lansdowneclub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">The Lansdowne Club</div>
+                    <div class="ct">Members Club &middot; London</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="lansdowne"
+                    data-og=""
+                    src="shots/lansdown.png"
+                    onerror="imgFallback(this)"
+                    alt="The Lansdowne Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>The Lansdowne Club</h3>
+              <div class="ct-tag">Private Members Club &middot; London</div>
+              <p>
+                London private members club — elegant, editorial frontend
+                covering membership, spaces, dining and events.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #d99a2b; --acc2: #7a4a12"
+          >
+            <a
+              href="https://fairfieldhuntclub.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>fairfieldhuntclub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Fairfield County Hunt Club</div>
+                    <div class="ct">Equestrian &amp; Social Club</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="fairfield"
+                    data-og=""
+                    src="shots/fairfield.png"
+                    onerror="imgFallback(this)"
+                    alt="Fairfield County Hunt Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Fairfield County Hunt Club</h3>
+              <div class="ct-tag">
+                Equestrian &amp; Social Club &middot; Westport, CT
+              </div>
+              <p>
+                Westport, CT equestrian &amp; social club — responsive site with
+                program pages, events and member resources.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #c9367a; --acc2: #6d1b45"
+          >
+            <a
+              href="https://www.caledonianclub.com/"
+              target="_blank"
+              rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>caledonianclub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">The Caledonian Club</div>
+                    <div class="ct">Members Club &middot; London</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="caledonian"
+                    data-og=""
+                    src="shots/caledonian.png"
+                    onerror="imgFallback(this)"
+                    alt="The Caledonian Club"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>The Caledonian Club</h3>
+              <div class="ct-tag">
+                Scottish Members Club &middot; Belgravia, London
+              </div>
+              <p>
+                Scottish private members club in Belgravia — sophisticated
+                frontend with rooms, dining, events and membership sections.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card reveal"
+            data-cat="frontend"
+            style="--acc1: #6d7cff; --acc2: #2a2f6b"
+          >
+            <a href="https://codieshub.com/" target="_blank" rel="noopener"
+              ><div class="frame">
+                <div class="frame-bar">
+                  <span class="fdot r"></span><span class="fdot y"></span
+                  ><span class="fdot g"></span
+                  ><span class="url"
+                    ><span class="lock"></span>codieshub.com</span
+                  >
+                </div>
+                <div class="shot">
+                  <div class="ph">
+                    <div class="mk">Frontend Build</div>
+                    <div class="nm">Codieshub</div>
+                    <div class="ct">Software Agency</div>
+                  </div>
+                  <img
+                    class="shot-img"
+                    data-slug="codieshub"
+                    data-og="https://codieshub.com/images/og-default.jpg"
+                    src="shots/codieshub.png"
+                    onerror="imgFallback(this)"
+                    alt="Codieshub"
+                  />
+                  <div class="go"><span>Visit live &#8599;</span></div>
+                </div>
+              </div></a
+            >
+            <div class="meta">
+              <h3>Codieshub</h3>
+              <div class="ct-tag">Software Development Agency</div>
+              <p>
+                Software development company site — marketing landing pages,
+                service sections and a polished, conversion-focused frontend.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="idx reveal">05. What's next?</p>
+        <h2 class="reveal">Let's build something.</h2>
+        <p class="reveal">
+          I'm currently open to new opportunities and freelance projects.
+          Whether you have a store to build, a theme to fix, or just want to
+          talk shop — my inbox is always open.
+        </p>
+        <a href="mailto:iamahsan96@gmail.com" class="btn solid reveal"
+          >Say hello &#8594;</a
+        >
+        <div class="socials reveal">
+          <a href="mailto:iamahsan96@gmail.com">&#9993; Email</a>
+          <a
+            href="https://github.com/QaziAhsan"
+            data-edit="github"
+            target="_blank"
+            >&#9906; GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/qazi-ahsan-3a4762177/"
+            data-edit="linkedin"
+            target="_blank"
+            >in LinkedIn</a
+          >
+          <a href="assets/qazi-resume.pdf" target="_blank" data-edit="resume"
+            >&#9636; Resume</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        Designed &amp; built by Qazi Ahsan &#183;
+        <span class="accent">2026</span>
+      </div>
+    </footer>
+
+    <script>
+      const nav = document.getElementById("nav");
+      addEventListener("scroll", () =>
+        nav.classList.toggle("scrolled", scrollY > 20),
+      );
+
+      // light / dark theme toggle (persisted)
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        const next =
+          document.documentElement.getAttribute("data-theme") === "light"
+            ? "dark"
+            : "light";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("theme", next);
+        } catch (e) {}
+      });
+      const toggle = document.getElementById("navToggle"),
+        links = document.getElementById("navLinks");
+      toggle.addEventListener("click", () => links.classList.toggle("open"));
+      links
+        .querySelectorAll("a")
+        .forEach((a) =>
+          a.addEventListener("click", () => links.classList.remove("open")),
+        );
+
+      // image fallback chain: shots/<slug>.png -> shots/<slug>.jpg -> og image -> branded placeholder
+      function imgFallback(img) {
+        const s = img.dataset.stage || "png";
+        if (s === "png") {
+          img.dataset.stage = "jpg";
+          img.src = "shots/" + img.dataset.slug + ".jpg";
+        } else if (s === "jpg") {
+          img.dataset.stage = "og";
+          if (img.dataset.og) {
+            img.src = img.dataset.og;
+          } else {
+            img.style.display = "none";
+          }
+        } else {
+          img.style.display = "none";
+        }
+      }
+
+      const io = new IntersectionObserver(
+        (es) => {
+          es.forEach((e, i) => {
+            if (e.isIntersecting) {
+              e.target.style.transitionDelay = Math.min(i, 4) * 60 + "ms";
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // work filter tabs (All / Shopify / Frontend)
+      const filterBar = document.getElementById("filters");
+      const cards = document.querySelectorAll(".proj-grid .card");
+      filterBar.addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        filterBar
+          .querySelectorAll("button")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        cards.forEach((c) => {
+          const show = f === "all" || c.dataset.cat === f;
+          c.classList.toggle("hide", !show);
+          if (show) c.classList.add("in");
+        });
+      });
+    </script>
+  </body>
+</html>
